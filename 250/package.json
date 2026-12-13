@@ -1,0 +1,12 @@
+{
+  "name": "parkside-parking-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local parking management web app backed by SQLite",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
